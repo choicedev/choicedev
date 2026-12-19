@@ -5,6 +5,7 @@
 <a href="https://www.linkedin.com/in/fabriciozamora/" title="Ver meu perfil no LinkedIn"><img title="Ver meu perfil no LinkedIn" src="assets/btn-linkedin.svg" height="42" alt="LinkedIn" /></a>&nbsp;
 <a href="https://discord.com/users/246904837508169728" title="Falar comigo no Discord"><img title="Falar comigo no Discord" src="assets/btn-discord.svg" height="42" alt="Discord" /></a>
 <img src="assets/about.svg" width="100%" alt="Sobre mim: engenharia pragmática para apps que não podem parar. Mais de 4 anos em aplicações corporativas de campo, Jetpack Compose, refatoração de legado e migrações do Android 14 ao 16." />
+<img src="https://raw.githubusercontent.com/choicedev/choicedev/output/contrib.svg" width="100%" alt="Gráfico de contribuições do último ano, com o robozinho Bit carregando e colocando cada commit no seu dia" />
 <img src="assets/projects.svg" width="100%" alt="Projetos: coisas que construí." />
 <a href="https://github.com/choicedev/ApplicationAlarm" title="Ver o código do WakeUp Planner"><img title="Ver o código do WakeUp Planner" src="assets/project-wakeup.svg" width="49%" alt="WakeUp Planner: app de alarme com Jetpack Compose e Material 3." /></a>
 <a href="https://github.com/choicedev/vps-homelab" title="Ver o código do VPS HomeLab"><img title="Ver o código do VPS HomeLab" src="assets/project-homelab.svg" width="49%" alt="VPS HomeLab: projetor Android de 1 GB virou servidor 24/7." /></a>
@@ -13,7 +14,6 @@
 <a href="https://github.com/choicedev/OSViewMap" title="Ver o código do OSViewTracker"><img title="Ver o código do OSViewTracker" src="assets/project-osview.svg" width="49%" alt="OSViewTracker: mapas com OpenStreetMap, modularizado por feature." /></a>
 <a href="https://github.com/choicedev/Notes-Application" title="Ver o código do Notes Application"><img title="Ver o código do Notes Application" src="assets/project-notes.svg" width="49%" alt="Notes Application: notas rápidas com persistência local e MVVM." /></a>
 <img src="assets/skills.svg" width="100%" alt="Stack do dia a dia: Kotlin, Java, SQL; Android SDK, Jetpack Compose, XML Views, Material 3; MVVM, MVP, Clean Architecture, Hilt, StateFlow, Coroutines; Retrofit, Room, SQLite, Firebase, SQL Server, PL/SQL; JUnit, Gradle, Google Play Console; Android Studio, Git Flow, Jira, Azure DevOps, Scrum." />
-<img src="https://raw.githubusercontent.com/choicedev/choicedev/output/contrib.svg" width="100%" alt="Gráfico de contribuições do último ano, com o robozinho Bit carregando e colocando cada commit no seu dia" />
 <img src="assets/contact.svg" width="100%" alt="Procurando um dev Android? Vamos conversar." />
 <a href="https://www.linkedin.com/in/fabriciozamora/" title="Ver meu perfil no LinkedIn"><img title="Ver meu perfil no LinkedIn" src="assets/btn-linkedin.svg" height="42" alt="LinkedIn" /></a>&nbsp;
 <a href="https://discord.com/users/246904837508169728" title="Falar comigo no Discord"><img title="Falar comigo no Discord" src="assets/btn-discord.svg" height="42" alt="Discord" /></a>&nbsp;

@@ -8,7 +8,7 @@ const OUT = process.argv[2] || 'dist/contrib.svg';
 const token = process.env.GITHUB_TOKEN;
 if (!token) throw new Error('GITHUB_TOKEN missing');
 
-const C = { bg: '#07090D', empty: '#0E141B', line: '#1B2530', text: '#F1F5F9', muted: '#94A3B8', dim: '#64748B', green: '#3DDC84', green2: '#86EFB4' };
+const C = { bg: '#07090D', empty: '#161B22', line: '#1B2530', text: '#F1F5F9', muted: '#94A3B8', dim: '#64748B', green: '#3DDC84', green2: '#86EFB4' };
 const LEVEL = { NONE: C.empty, FIRST_QUARTILE: '#0E3B24', SECOND_QUARTILE: '#16653A', THIRD_QUARTILE: '#26A65B', FOURTH_QUARTILE: C.green };
 const MONTHS = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
 
@@ -51,7 +51,7 @@ weeks.forEach((w, c) => {
   const x = X0 + c * P;
   w.contributionDays.forEach((d) => {
     const r = new Date(`${d.date}T00:00:00Z`).getUTCDay(), y = Y0 + r * P;
-    grid += `<rect x="${x}" y="${y}" width="${CELL}" height="${CELL}" rx="2.5" fill="${C.empty}"><title>${d.date}: ${d.contributionCount}</title></rect>`;
+    grid += `<rect x="${x}" y="${y}" width="${CELL}" height="${CELL}" rx="2.5" fill="${C.empty}" stroke="#FFFFFF" stroke-opacity=".06"><title>${d.date}: ${d.contributionCount}</title></rect>`;
     if (d.contributionCount > 0) targets.push({ x, y, cx: x + CELL / 2, cy: y + CELL / 2, count: d.contributionCount, f: LEVEL[d.contributionLevel], date: d.date });
   });
   const m = new Date(`${w.contributionDays[0].date}T00:00:00Z`).getUTCMonth();
