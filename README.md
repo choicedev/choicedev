@@ -1,88 +1,61 @@
 <div align="center">
 
-  # Fabricio Zamora (Choice) 👋
-  ### Desenvolvedor Android Nativo | Kotlin & Jetpack Compose
-  
-  <p align="center">
-    <i>"Fazendo apps com café e código ☕"</i>
-  </p>
+<a href="https://portfolio-choice.vercel.app/"><img src="assets/hero.svg" width="100%" alt="Fabricio Zamora, Desenvolvedor Android. Kotlin e Java, Jetpack Compose, MVVM e Clean Architecture. Disponível para novas oportunidades: presencial, híbrido ou remoto. 5+ anos com apps Android nativos e app B2B de missão crítica usado em campo." /></a>
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabriciozamora/)
-  [![Portfólio](https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-choice.vercel.app/)
-  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/choicedev)
+<a href="https://portfolio-choice.vercel.app/"><img src="assets/btn-portfolio.svg" height="42" alt="Ver portfólio" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/fabriciozamora/"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn" /></a>&nbsp;
+<a href="https://discord.com/users/246904837508169728"><img src="assets/btn-discord.svg" height="42" alt="Discord" /></a>
 
-  <br />
+<br /><br />
 
-  <img src="https://i.imgur.com/H5m4U6F.gif" width="100%" max-width="800px" alt="Banner Animation" />
+<img src="assets/about.svg" width="100%" alt="Sobre mim: engenharia pragmática para apps que não podem parar. Mais de 4 anos em aplicações corporativas de campo, Jetpack Compose, refatoração de legado e migrações do Android 14 ao 16." />
+
+<br /><br />
+
+<img src="assets/experience.svg" width="100%" alt="Experiência em git log: Namoa Digital, Desenvolvedor Android (jul 2022 a ago 2026); estágio na MaxProcess (jun 2021 a jun 2022); Tecnólogo em ADS na Metodista (2021); Auxiliar de T.I. (2019)." />
 
 </div>
 
----
+<details>
+<summary><b>Ver detalhes da Namoa Digital</b> · Desenvolvedor Android · jul 2022 – ago 2026 · São Caetano do Sul · Híbrido</summary>
+<br />
 
-### 👨‍💻 Sobre Mim
+App Android da [Namoa](https://www.namoadigital.com/), plataforma B2B de missão crítica para gestão de operações, inspeções e checklists em grandes corporações.
 
-Desenvolvedor Android com mais de 3 anos de experiência no desenvolvimento de aplicações nativas, focado em **Kotlin**, **Jetpack Compose** e arquiteturas escaláveis (**MVVM**, **Clean Architecture** e **MVP**).
-
-- 🏢 Atuando no desenvolvimento e manutenção de apps com **Kotlin/Java**, integração com APIs REST e persistência local.
-- 📱 Experiência com **Jetpack Compose** e **XML** para construção de interfaces modernas e reativas.
-- 🛠️ Domínio em injeção de dependências (**Hilt**), banco de dados local (**Room**, **SQLite**) e rede (**Retrofit**).
-- 🔄 Prática sólida com controle de versionamento via **Git** / **Git Flow** e metodologias ágeis (**Scrum**, **JIRA**).
-- 💡 Comprometido com boas práticas de engenharia de software, código limpo e aprendizado contínuo.
-
----
-
-### 🚀 Projetos em Destaque
-
-| Projeto | Descrição | Tecnologias | Repositório |
-| :--- | :--- | :--- | :---: |
-| ⏰ **Alarm Application** | Aplicativo moderno que permite criar, gerenciar e adiar alarmes com precisão e responsividade em segundo plano. | `Kotlin` `Clean Arch` `Hilt` `Room` `AlarmManager` | [Acessar](https://github.com/choicedev/ApplicationAlarm) |
-| 📝 **Notes Application** | Aplicativo completo para gerenciamento de notas rápidas, persistência eficiente e arquitetura escalável. | `Kotlin` `MVVM` `Hilt` `Room` | [Acessar](https://github.com/choicedev/Notes-Application) |
-| 🍔 **MonkeyFoodFork** | Busca e visualização detalhada de receitas consumindo a API Food2Fork com cache e paginação. | `Kotlin` `Retrofit` `MVVM` `Hilt` `Room` | [Acessar](https://github.com/choicedev/MonkeyFoodFork) |
-| 🗺️ **OSViewTracker** | Visualização interativa e navegação em mapas utilizando a API do OpenStreetView e serviços de localização. | `Kotlin` `MVVM` `Hilt` `Location Services` | [Acessar](https://github.com/choicedev/OSViewMap) |
-
----
-
-### 🛠️ Tecnologias & Ferramentas
-
-#### 📱 Android & UI
-<p align="left">
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/Android_SDK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android SDK" />
-</p>
-
-#### 🏛️ Arquitetura, Injeção & Rede
-<p align="left">
-  <img src="https://img.shields.io/badge/MVVM-333333?style=for-the-badge&logo=android&logoColor=white" alt="MVVM" />
-  <img src="https://img.shields.io/badge/Clean_Architecture-00599C?style=for-the-badge&logoColor=white" alt="Clean Arch" />
-  <img src="https://img.shields.io/badge/Hilt-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Hilt" />
-  <img src="https://img.shields.io/badge/Retrofit-0095D5?style=for-the-badge&logo=square&logoColor=white" alt="Retrofit" />
-  <img src="https://img.shields.io/badge/Coroutines-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Coroutines" />
-</p>
-
-#### 💾 Dados & Ferramentas
-<p align="left">
-  <img src="https://img.shields.io/badge/Room_Database-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="Room" />
-  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" alt="Android Studio" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/Git_Flow-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git Flow" />
-</p>
-
----
+- **Modernização de interface:** novas features e migração de layouts XML legados para Jetpack Compose, com componentes reutilizáveis.
+- **Arquitetura:** Clean Architecture e MVVM com ViewModels e Hilt, isolando regras de negócio e viabilizando testes unitários.
+- **Compatibilidade:** atualização para Android 14, 15 e 16, com ajustes em AGP e dependências para o Google Play Console.
+- **Qualidade:** testes com JUnit, análise de crash logs e consultas PL/SQL para auditoria e integridade dos dados.
+- **Fluxo:** Git Flow e cerimônias Scrum no Jira.
+</details>
 
 <div align="center">
 
-### 📈 Estatísticas do GitHub
+<br />
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=choicedev&theme=radical&hide_border=true" alt="GitHub Streak" />
-</p>
+<img src="assets/projects.svg" width="100%" alt="Projetos: coisas que construí." />
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=choicedev&theme=radical" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=choicedev&theme=radical" alt="Repos per Language" />
-</p>
+<a href="https://github.com/choicedev/ApplicationAlarm"><img src="assets/project-wakeup.svg" width="49%" alt="WakeUp Planner: app de alarme com Jetpack Compose e Material 3." /></a>
+<a href="https://github.com/choicedev/vps-homelab"><img src="assets/project-homelab.svg" width="49%" alt="VPS HomeLab: projetor Android de 1 GB virou servidor 24/7." /></a>
+<a href="https://github.com/choicedev/YummyFood"><img src="assets/project-yummy.svg" width="49%" alt="Yummy Food: app de delivery a partir de um protótipo no Figma." /></a>
+<a href="https://github.com/choicedev/MonkeyFoodFork"><img src="assets/project-monkey.svg" width="49%" alt="MonkeyFoodFork: receitas da API Food2Fork com cache local." /></a>
+<a href="https://github.com/choicedev/OSViewMap"><img src="assets/project-osview.svg" width="49%" alt="OSViewTracker: mapas com OpenStreetMap, modularizado por feature." /></a>
+<a href="https://github.com/choicedev/Notes-Application"><img src="assets/project-notes.svg" width="49%" alt="Notes Application: notas rápidas com persistência local e MVVM." /></a>
+
+<br /><br />
+
+<img src="assets/skills.svg" width="100%" alt="Stack do dia a dia: Kotlin, Java, SQL; Android SDK, Jetpack Compose, XML Views, Material 3; MVVM, MVP, Clean Architecture, Hilt, StateFlow, Coroutines; Retrofit, Room, SQLite, Firebase, SQL Server, PL/SQL; JUnit, Gradle, Google Play Console; Android Studio, Git Flow, Jira, Azure DevOps, Scrum." />
+
+<br /><br />
+
+<img src="https://raw.githubusercontent.com/choicedev/choicedev/output/snake.svg" width="100%" alt="Cobra comendo o gráfico de contribuições" />
+
+<br /><br />
+
+<img src="assets/contact.svg" width="100%" alt="Procurando um dev Android? Vamos conversar." />
+
+<a href="https://www.linkedin.com/in/fabriciozamora/"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn" /></a>&nbsp;
+<a href="https://discord.com/users/246904837508169728"><img src="assets/btn-discord.svg" height="42" alt="Discord" /></a>&nbsp;
+<a href="https://portfolio-choice.vercel.app/"><img src="assets/btn-portfolio.svg" height="42" alt="Ver portfólio" /></a>
 
 </div>
