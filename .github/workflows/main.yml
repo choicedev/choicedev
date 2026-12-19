@@ -1,4 +1,4 @@
-name: Generate snake
+name: Generate contributions
 
 on:
   schedule:
@@ -11,15 +11,19 @@ permissions:
   contents: write
 
 jobs:
-  snake:
+  contributions:
     runs-on: ubuntu-latest
     steps:
-      - uses: Platane/snk/svg-only@v3
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
         with:
-          github_user_name: choicedev
-          # cores do portfólio: cobra verde Android sobre pontos escuros
-          outputs: |
-            dist/snake.svg?color_snake=#3DDC84&color_dots=#0E141B,#0E3B24,#16653A,#26A65B,#3DDC84
+          node-version: 20
+
+      # gráfico de contribuições com o robô Android (scripts/contrib.mjs)
+      - run: node scripts/contrib.mjs dist/contrib.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
